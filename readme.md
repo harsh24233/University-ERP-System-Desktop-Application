@@ -168,9 +168,3 @@ Performance:
 * Mobile support
 
 ---
-
-## Author
-
-Harsh
-B.Tech Computer Science with Applied Mathematics
-IIIT Delhi
